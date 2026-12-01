@@ -8,6 +8,15 @@ use Tests\Support\BaseBagSuite;
 
 final class SetTest extends BaseBagSuite
 {
+    public function testDotSetUpdatesTheBagInPlace(): void
+    {
+        $bag = $this->dot([]);
+        $bag->set('corgis.long', 'Gerald');
+        $bag->set('corgis.short', 'Rupert');
+
+        $this->assertSame('Gerald', $bag->get('corgis.long'));
+        $this->assertSame(['long' => 'Gerald', 'short' => 'Rupert'], $bag->get('corgis'));
+    }
     public function testSetValueByDotNotation(): void
     {
         $values = [
