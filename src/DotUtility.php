@@ -96,8 +96,9 @@ class DotUtility extends Utility
     #[Override]
     public function set(string|int $index, mixed $value): DotUtility
     {
-        $newBag = $this->bag;
-        $array = &$newBag;
+        // Updates this bag in place (as before 2026.1.0) and returns a copy, so callers
+        // that ignore the return value, such as myerscode/config, keep working.
+        $array = &$this->bag;
 
         $keys = explode('.', (string) $index);
 
@@ -114,7 +115,7 @@ class DotUtility extends Utility
 
         $array[array_shift($keys)] = $value;
 
-        return new static($newBag);
+        return new static($this->bag);
     }
 
     /**
