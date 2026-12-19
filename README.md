@@ -3,9 +3,6 @@
   <img alt="utilities-bags" src="art/utilities-bags-banner-light.png">
 </picture>
 
-# Bags Utilities
-> A PHP helper utility class for fluent interaction and manipulation of collection data, using immutable bags
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/utilities-bags/v/stable)](https://packagist.org/packages/myerscode/utilities-bags)
 [![Total Downloads](https://poser.pugx.org/myerscode/utilities-bags/downloads)](https://packagist.org/packages/myerscode/utilities-bags)
 [![PHP Version Require](http://poser.pugx.org/myerscode/utilities-bags/require/php)](https://packagist.org/packages/myerscode/utilities-bags)
