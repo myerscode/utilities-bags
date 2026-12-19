@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/utilities-bags-banner-dark.png">
+  <img alt="utilities-bags" src="art/utilities-bags-banner-light.png">
+</picture>
+
 # Bags Utilities
 > A PHP helper utility class for fluent interaction and manipulation of collection data, using immutable bags
 
